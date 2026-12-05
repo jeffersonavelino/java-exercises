@@ -20,7 +20,6 @@ This project contains exercises developed while studying Java fundamentals. The 
 - ✅ Module 03 - Operators
 - ✅ Module 04 - Conditional Statements
 - ✅ Module 05 - Repetitive Structures
-- ⏳ Module 06 - Arrays
 
 ## Author
 
